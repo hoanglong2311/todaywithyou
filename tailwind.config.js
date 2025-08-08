@@ -18,8 +18,8 @@ module.exports = {
         },
       },
       fontFamily: {
-        sans: ['Inter', 'system-ui', 'sans-serif'],
-        script: ['Dancing Script', 'cursive'],
+        sans: ['VT323', 'monospace'],
+        mono: ['VT323', 'monospace'],
       },
       spacing: {
         'xs': '0.5rem',

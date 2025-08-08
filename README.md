@@ -50,9 +50,9 @@ Text Gray: #666666
 ```
 
 ### **Typography**
-- **Brand Logo**: Dancing Script (cursive)
-- **Body Text**: Inter (sans-serif)
-- **Headings**: Bold weights with proper hierarchy
+- **Brand Logo**: VT323 (monospace, retro pixel font)
+- **Body Text**: VT323 (monospace, retro pixel font)
+- **Headings**: VT323 with proper hierarchy and sizing
 
 ### **Component Patterns**
 - **Buttons**: Primary (green) and outline (black border) variants

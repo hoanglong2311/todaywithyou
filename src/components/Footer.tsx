@@ -58,7 +58,7 @@ export default function Footer() {
             {[1, 2, 3, 4].map((i) => (
               <Link
                 key={i}
-                href="https://www.instagram.com/elgin.sgn"
+                href="https://www.instagram.com/todaywithyou.vn/"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="aspect-square bg-gray-200 hover:bg-gray-300 transition-colors rounded-lg flex items-center justify-center"

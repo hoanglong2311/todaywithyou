@@ -143,6 +143,7 @@ This project is ready for deployment on:
 - **Next.js 14** - React framework with App Router
 - **TypeScript** - Type safety and better development experience
 - **Tailwind CSS** - Utility-first CSS framework
+- **VT323 Font** - Retro monospace pixel font from Google Fonts
 - **React Hook Form** - Form handling and validation
 - **Lucide React** - Modern icon library
 - **Yup** - Schema validation
