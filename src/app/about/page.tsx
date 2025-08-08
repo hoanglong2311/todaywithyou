@@ -28,7 +28,7 @@ export default function AboutPage() {
             
             <div className="space-y-6">
               <p className="text-lg leading-relaxed">
-                The name Elgin is a nod to the street name in Hong Kong where our founders met, and serves as the inspiration behind the restaurant's food concept. The street itself is a bustling hub lined with mom & pop eateries to Michelin-starred restaurants serving a range of flavors and cuisines. We wanted to bring this vibrant energy and diversity to the forefront of our concept against the backdrop of Saigon.
+                The name Elgin is a nod to the street name in Hong Kong where our founders met, and serves as the inspiration behind the restaurant&#39;s food concept. The street itself is a bustling hub lined with mom & pop eateries to Michelin-starred restaurants serving a range of flavors and cuisines. We wanted to bring this vibrant energy and diversity to the forefront of our concept against the backdrop of Saigon.
               </p>
               
               <p className="text-lg leading-relaxed">

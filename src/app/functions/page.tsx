@@ -27,7 +27,7 @@ export default function FunctionsPage() {
             </div>
             
             <p className="text-xl leading-relaxed max-w-3xl mx-auto">
-              Whether you're planning an intimate dinner party, corporate event, or special celebration, 
+              Whether you&#39;re planning an intimate dinner party, corporate event, or special celebration, 
               Elgin provides the perfect setting with our signature Asian-inspired cuisine and natural wines.
             </p>
           </section>

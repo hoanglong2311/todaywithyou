@@ -2,6 +2,7 @@
 
 import { useState } from 'react'
 import Link from 'next/link'
+import Image from 'next/image'
 import { usePathname } from 'next/navigation'
 import { Menu, X } from 'lucide-react'
 import { navigationItems, reservationLink } from '@/data/navigation'
@@ -25,8 +26,14 @@ export default function Header() {
           </Link>
 
           {/* Logo */}
-          <Link href="/" className="text-brand text-primary-green">
-            elgin
+          <Link href="/" className="flex items-center" aria-label="Home">
+            <Image
+              src="/images/logo.svg"
+              alt="Today With You logo"
+              width={140}
+              height={32}
+              priority
+            />
           </Link>
 
           {/* Desktop Navigation */}

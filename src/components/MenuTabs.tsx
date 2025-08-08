@@ -60,7 +60,7 @@ export default function MenuTabs({ className = '' }: MenuTabsProps) {
         ))}
         
         <div className="text-sm text-gray-600 border-t pt-4">
-          <p>All prices are quoted in '000 VND, and are subject to 5% service charge and 8% VAT.</p>
+          <p>All prices are quoted in &#39;000 VND, and are subject to 5% service charge and 8% VAT.</p>
           <p>Please inform the team of any dietaries or allergies before ordering.</p>
         </div>
       </div>
@@ -113,7 +113,7 @@ export default function MenuTabs({ className = '' }: MenuTabsProps) {
         ))}
         
         <div className="text-sm text-gray-600 border-t pt-4">
-          <p>All prices are quoted in '000 VND, and are subject to 5% service charge and 8% VAT.</p>
+          <p>All prices are quoted in &#39;000 VND, and are subject to 5% service charge and 8% VAT.</p>
           <p>Please inform the team of any dietaries or allergies before ordering.</p>
         </div>
       </div>

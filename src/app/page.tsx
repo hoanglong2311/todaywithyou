@@ -101,11 +101,11 @@ export default function HomePage() {
             
             <div className="space-y-4 text-lg leading-relaxed mb-8">
               <p>
-                Our menu reflects our team's appreciation for global flavors and the warmth of a shared meal.
+                Our menu reflects our team&#39;s appreciation for global flavors and the warmth of a shared meal.
               </p>
               
               <p>
-                Our chefs take great pride in preparing every dish with care, focusing on high-quality local ingredients paired with some of the world's best produce.
+                Our chefs take great pride in preparing every dish with care, focusing on high-quality local ingredients paired with some of the world&#39;s best produce.
               </p>
             </div>
 
